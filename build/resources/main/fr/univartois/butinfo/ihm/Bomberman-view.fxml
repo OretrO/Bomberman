@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="fr.univartois.butinfo.ihm.controller.BombermanController">
+    <top>
+        <HBox spacing="20" alignment="CENTER_LEFT" style="-fx-padding: 10;">
+            <ImageView fx:id="lifeIcon" fitWidth="32" fitHeight="32"/>
+            <Label text="Vies:"/>
+            <Label fx:id="lifeLabel" style="-fx-font-weight: bold;"/>
+            <Label text="Bombes:"/>
+            <Label fx:id="bombLabel" style="-fx-font-weight: bold;"/>
+            <Label text="Ennemis:"/>
+            <Label fx:id="enemyLabel" style="-fx-font-weight: bold;"/>
+            <ImageView fx:id="currentBombIcon" fitWidth="32" fitHeight="32"/>
+            <Label text="Bombe sélectionnée"/>
+        </HBox>
+    </top>
+    <center>
+        <GridPane fx:id="gameGrid" hgap="0" vgap="0" style="-fx-background-color: #222; -fx-padding: 10;"/>
+    </center>
+    <bottom>
+        <HBox spacing="20" alignment="CENTER" style="-fx-padding: 10;">
+            <Button text="Inventaire" onAction="#onInventory"/>
+            <Button text="Recommencer" onAction="#onRestart"/>
+        </HBox>
+    </bottom>
+</BorderPane>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="fr.univartois.butinfo.ihm.controller.InventoryController">
+    <left>
+        <ListView fx:id="bombListView"/>
+    </left>
+    <center>
+        <VBox spacing="10">
+            <ImageView fx:id="bombImage" fitWidth="48" fitHeight="48"/>
+            <Label fx:id="bombName"/>
+            <Label fx:id="bombDescription"/>
+        </VBox>
+    </center>
+    <bottom>
+        <HBox spacing="10" alignment="CENTER">
+            <Button text="Valider" onAction="#onValidate"/>
+            <Button text="Annuler" onAction="#onCancel"/>
+        </HBox>
+    </bottom>
+</BorderPane>
